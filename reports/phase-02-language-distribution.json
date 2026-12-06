@@ -1,0 +1,9 @@
+{
+  "phase": 2,
+  "languages": {
+    "en": 0,
+    "hi": 0,
+    "gu": 0
+  },
+  "note": "No live external corpus ingested yet; distribution will be populated upon verified source approval."
+}

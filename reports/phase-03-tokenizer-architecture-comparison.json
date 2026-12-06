@@ -1,0 +1,12 @@
+{
+  "phase": 3,
+  "architectures_compared": [
+    "Byte-level BPE",
+    "Unicode/codepoint-aware BPE",
+    "SentencePiece Unigram",
+    "SentencePiece BPE"
+  ],
+  "recommended_candidate": "SentencePiece Unigram (with byte fallback, pending corpus benchmark)",
+  "alternative_candidate": "SentencePiece BPE (with byte fallback)",
+  "corpus_status": "BLOCKED (0 approved records)"
+}

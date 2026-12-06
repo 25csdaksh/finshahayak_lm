@@ -1,0 +1,12 @@
+{
+  "phase": 20,
+  "production_corpus": {"imported": 0, "approved": 0, "export_eligible": 0},
+  "test_only_fixture_validated": true,
+  "test_fixtures_excluded_from_production": true,
+  "readiness": {
+    "corpus": "CORPUS_NOT_READY",
+    "dataset_export": "DATASET_EXPORT_NOT_READY",
+    "tokenizer": "TOKENIZER_NOT_READY",
+    "pretraining": "PRETRAINING_NOT_READY"
+  }
+}

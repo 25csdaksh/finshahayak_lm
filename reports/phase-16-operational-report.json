@@ -1,0 +1,18 @@
+{
+  "phase": 16,
+  "genuine_contributors": 0,
+  "consent_complete_contributors": 0,
+  "submissions_received": 0,
+  "content_review_pending": 0,
+  "compliance_review_pending": 0,
+  "approved_submissions": 0,
+  "rejected_submissions": 0,
+  "revoked_records": 0,
+  "export_eligible_records": 0,
+  "language_distribution": {"en": 0, "hi": 0, "gu": 0},
+  "readiness": {
+    "corpus": "CORPUS_NOT_READY",
+    "tokenizer": "TOKENIZER_NOT_READY",
+    "pretraining": "PRETRAINING_NOT_READY"
+  }
+}

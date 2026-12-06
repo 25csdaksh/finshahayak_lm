@@ -1,0 +1,9 @@
+{
+  "phases": "36-41",
+  "python_version": "3.11.9",
+  "pytorch_version": "2.6.0+cu124",
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "seed": 42,
+  "command": ".\\.venv\\Scripts\\python.exe -m pytest -v",
+  "run_status": "NON_PRODUCTION_VERIFIED"
+}

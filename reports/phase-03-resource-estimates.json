@@ -1,0 +1,7 @@
+{
+  "phase": 3,
+  "tokenizer_training_device": "CPU (RAM-bound)",
+  "gpu_required_for_tokenizer_training": false,
+  "benchmark_executed": false,
+  "note": "No tokenizer training benchmark executed because approved corpus is 0 records."
+}

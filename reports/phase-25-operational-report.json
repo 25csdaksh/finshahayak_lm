@@ -1,0 +1,14 @@
+{
+  "phase": 25,
+  "actual_drafts_created": 10,
+  "draft_language_distribution": {"en": 4, "hi": 3, "gu": 3},
+  "authoring_method": "AI_ASSISTED_DRAFT",
+  "submitted_records": 0,
+  "fact_checked_records": 0,
+  "rights_cleared_records": 0,
+  "approved_records": 0,
+  "export_eligible_records": 0,
+  "corpus_readiness": "CORPUS_NOT_READY",
+  "tokenizer_readiness": "TOKENIZER_NOT_READY",
+  "pretraining_readiness": "PRETRAINING_NOT_READY"
+}

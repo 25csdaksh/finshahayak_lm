@@ -1,0 +1,19 @@
+{
+  "phase_range": "76-90",
+  "final_verdict": "ENGINEERING READY",
+  "approved_corpus_count": 0,
+  "tokenizer_status": "TOKENIZER_NOT_READY",
+  "pretraining_status": "PRETRAINING_NOT_READY",
+  "sft_status": "SFT_NOT_READY",
+  "rtx3050_benchmarks": [
+    {"batch_size": 2, "seq_len": 256, "fp16": false, "step_time_s": 0.2609, "tokens_per_s": 1962.3, "peak_alloc_mb": 690.92, "peak_reserved_mb": 726.0},
+    {"batch_size": 4, "seq_len": 256, "fp16": true, "step_time_s": 0.1792, "tokens_per_s": 5715.1, "peak_alloc_mb": 856.96, "peak_reserved_mb": 942.0}
+  ],
+  "tests": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -v",
+    "passed": 121,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 8.16
+  }
+}

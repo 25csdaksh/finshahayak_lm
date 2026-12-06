@@ -1,0 +1,6 @@
+{
+  "phase": 4,
+  "context_lengths_evaluated": [256, 512, 1024, 2048],
+  "recommended_initial_context": 1024,
+  "rationale": "1024 balances Indian financial document/Q&A coverage with 6GB VRAM activation budgets."
+}

@@ -1,0 +1,38 @@
+{
+  "phase": "2.1",
+  "audit_date": "2026-12-04",
+  "total_sources_audited": 4,
+  "approved_sources": 0,
+  "legal_review_required": 3,
+  "restricted": 1,
+  "sources": [
+    {
+      "source_id": "rbi_fin_edu_public",
+      "publisher": "Reserve Bank of India (RBI)",
+      "status": "LEGAL_REVIEW_REQUIRED",
+      "ml_training_permitted": false,
+      "approved_for_ingestion": false
+    },
+    {
+      "source_id": "sebi_investor_edu",
+      "publisher": "Securities and Exchange Board of India (SEBI)",
+      "status": "LEGAL_REVIEW_REQUIRED",
+      "ml_training_permitted": false,
+      "approved_for_ingestion": false
+    },
+    {
+      "source_id": "npci_upi_safety",
+      "publisher": "National Payments Corporation of India (NPCI)",
+      "status": "RESTRICTED",
+      "ml_training_permitted": false,
+      "approved_for_ingestion": false
+    },
+    {
+      "source_id": "irdai_policyholder_edu",
+      "publisher": "Insurance Regulatory and Development Authority of India (IRDAI)",
+      "status": "LEGAL_REVIEW_REQUIRED",
+      "ml_training_permitted": false,
+      "approved_for_ingestion": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# FinSahayakLM V2 — Corpus Acquisition & Rights Clearance Tracker
+items:
+  - source_id: "rbi_fin_edu_public"
+    track: "publisher_permission"
+    review_status: "LEGAL_REVIEW_REQUIRED"
+    permission_requested: false
+    approved_for_ingestion: false
+    license_obligations: "All Rights Reserved; written permission required"
+    exclusion_reason: "No ML training grant"
+
+  - source_id: "sebi_investor_edu"
+    track: "publisher_permission"
+    review_status: "LEGAL_REVIEW_REQUIRED"
+    permission_requested: false
+    approved_for_ingestion: false
+    license_obligations: "Prior written permission via mail + attribution"
+    exclusion_reason: "Awaiting written permission"
+
+  - source_id: "npci_upi_safety"
+    track: "publisher_permission"
+    review_status: "RESTRICTED"
+    permission_requested: false
+    approved_for_ingestion: false
+    license_obligations: "All rights reserved; reproduction restricted"
+    exclusion_reason: "Restricted copyright"
+
+  - source_id: "irdai_policyholder_edu"
+    track: "publisher_permission"
+    review_status: "LEGAL_REVIEW_REQUIRED"
+    permission_requested: false
+    approved_for_ingestion: false
+    license_obligations: "Attribution required; ML training terms ambiguous"
+    exclusion_reason: "Ambiguous ML training scope"
+
+  - source_id: "original_human_authored_en_hi_gu"
+    track: "original_content"
+    review_status: "DISCOVERED"
+    permission_requested: false
+    approved_for_ingestion: false
+    license_obligations: "Author ownership declaration + fact-check required"
+    exclusion_reason: "Not yet authored"

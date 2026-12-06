@@ -1,0 +1,17 @@
+{
+  "planned_assignments_count": 3,
+  "planned_languages": {
+    "en": 1,
+    "hi": 1,
+    "gu": 1
+  },
+  "planned_domains": {
+    "upi_digital_payments": 1,
+    "banking": 1,
+    "credit_loans": 1
+  },
+  "actual_submissions_count": 0,
+  "actual_languages": {},
+  "actual_domains": {},
+  "actual_review_outcomes": {}
+}

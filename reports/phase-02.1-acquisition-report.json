@@ -1,0 +1,8 @@
+{
+  "phase": "2.1",
+  "approved_sources_count": 0,
+  "raw_documents_acquired": 0,
+  "clean_records": 0,
+  "status": "stopped_no_verified_ml_license",
+  "note": "No candidate source had explicit ML training permission; corpus count preserved at 0 per governance policy."
+}

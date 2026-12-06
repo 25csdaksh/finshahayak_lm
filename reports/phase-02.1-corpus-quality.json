@@ -1,0 +1,9 @@
+{
+  "phase": "2.1",
+  "clean_records": 0,
+  "duplicate_removals": 0,
+  "pii_exclusions": 0,
+  "cross_split_document_overlap": 0,
+  "ready_for_tokenizer_experimentation": false,
+  "reason": "0 approved records acquired; further licensed corpus acquisition is required."
+}

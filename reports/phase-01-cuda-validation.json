@@ -1,0 +1,24 @@
+{
+  "timestamp_utc": "2026-12-03T19:37:38.946302+00:00",
+  "torch_version": "2.6.0+cu124",
+  "torch_cuda_version": "12.4",
+  "cuda_available": true,
+  "device_count": 1,
+  "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "total_vram_mib": 6143.5,
+  "checks": {
+    "cuda_allocation_and_arithmetic": true,
+    "cpu_gpu_transfer": true,
+    "fp16_autocast_finite_output": true,
+    "backward_and_adamw_step": true,
+    "cuda_synchronize": true
+  },
+  "reproducibility": {
+    "seed": 42,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "deterministic_algorithms_enabled": true,
+    "note": "Deterministic CUDA behavior can still depend on specific ops and environment."
+  },
+  "all_passed": true
+}

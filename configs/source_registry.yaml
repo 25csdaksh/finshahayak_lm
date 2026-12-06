@@ -1,0 +1,63 @@
+# FinSahayakLM V2 — Source Provenance & Licensing Registry (Phase 2.1 Audited)
+# Policy: Do not infer ML training permission from public accessibility or government ownership.
+
+sources:
+  - source_id: "rbi_fin_edu_public"
+    publisher: "Reserve Bank of India (RBI)"
+    origin: "https://www.rbi.org.in/financialeducation/"
+    retrieval_date: "2026-12-04"
+    content_type: "financial_education_portal"
+    languages: ["en", "hi", "gu"]
+    domain: "banking_and_rbi_education"
+    license: "All Rights Reserved (RBI Copyright Policy)"
+    ml_training_permitted: false
+    permitted_usage_status: "LEGAL_REVIEW_REQUIRED"
+    redistribution_restrictions: "All rights reserved to RBI; no explicit ML training or bulk redistribution grant."
+    attribution_requirements: "N/A (not approved)"
+    approved_for_ingestion: false
+    reviewer_rationale: "Website states All Rights Reserved. Public accessibility does not grant ML training rights."
+
+  - source_id: "sebi_investor_edu"
+    publisher: "Securities and Exchange Board of India (SEBI)"
+    origin: "https://investor.sebi.gov.in/"
+    retrieval_date: "2026-12-04"
+    content_type: "investor_education_portal"
+    languages: ["en", "hi", "gu"]
+    domain: "investments_and_mutual_funds"
+    license: "Permission-Required Reproduction (SEBI Copyright Policy)"
+    ml_training_permitted: false
+    permitted_usage_status: "LEGAL_REVIEW_REQUIRED"
+    redistribution_restrictions: "Reproduction permitted only after obtaining proper permission via mail."
+    attribution_requirements: "Prominent acknowledgment required if permission is granted."
+    approved_for_ingestion: false
+    reviewer_rationale: "Requires prior permission before reproduction; cannot ingest without written authorization."
+
+  - source_id: "npci_upi_safety"
+    publisher: "National Payments Corporation of India (NPCI)"
+    origin: "https://www.npci.org.in/"
+    retrieval_date: "2026-12-04"
+    content_type: "digital_payments_portal"
+    languages: ["en", "hi"]
+    domain: "digital_payments_and_upi"
+    license: "All Rights Reserved (NPCI Copyright)"
+    ml_training_permitted: false
+    permitted_usage_status: "RESTRICTED"
+    redistribution_restrictions: "Unauthorized copying, reproduction, or distribution is restricted."
+    attribution_requirements: "N/A (restricted)"
+    approved_for_ingestion: false
+    reviewer_rationale: "Explicitly reserves all rights and restricts unauthorized reproduction."
+
+  - source_id: "irdai_policyholder_edu"
+    publisher: "Insurance Regulatory and Development Authority of India (IRDAI)"
+    origin: "https://www.irdai.gov.in/"
+    retrieval_date: "2026-12-04"
+    content_type: "insurance_education_portal"
+    languages: ["en", "hi"]
+    domain: "insurance_fundamentals"
+    license: "GoI-style Attribution / Unverified ML Terms"
+    ml_training_permitted: false
+    permitted_usage_status: "LEGAL_REVIEW_REQUIRED"
+    redistribution_restrictions: "Accurate reproduction with attribution; ML training/derivative weights not explicitly addressed."
+    attribution_requirements: "Prominent acknowledgment of IRDAI."
+    approved_for_ingestion: false
+    reviewer_rationale: "Ambiguous whether standard reproduction clause covers ML model training; held for legal review."

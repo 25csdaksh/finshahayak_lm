@@ -1,0 +1,11 @@
+{
+  "phase": 23,
+  "actual_drafts_authored": 0,
+  "actual_records_submitted": 0,
+  "actual_approved_records": 0,
+  "rights_cleared_records": 0,
+  "export_eligible_records": 0,
+  "corpus_readiness": "CORPUS_NOT_READY",
+  "tokenizer_readiness": "TOKENIZER_NOT_READY",
+  "pretraining_readiness": "PRETRAINING_NOT_READY"
+}

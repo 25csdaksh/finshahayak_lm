@@ -1,0 +1,13 @@
+{
+  "phase": 24,
+  "actual_records_authored": 0,
+  "actual_records_submitted": 0,
+  "actual_records_approved": 0,
+  "rights_cleared_records": 0,
+  "export_eligible_records": 0,
+  "language_distribution": {"en": 0, "hi": 0, "gu": 0},
+  "acquisition_status": "BLOCKED",
+  "corpus_readiness": "CORPUS_NOT_READY",
+  "tokenizer_readiness": "TOKENIZER_NOT_READY",
+  "pretraining_readiness": "PRETRAINING_NOT_READY"
+}

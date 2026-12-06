@@ -1,0 +1,1 @@
+{"phase": 9, "fp16_amp": {"status": "PASSED", "peak_allocated_mib": 1014.53, "duration_sec": 2.578, "last_loss": 9.7633}}

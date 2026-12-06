@@ -1,0 +1,9 @@
+{
+  "phase": 4,
+  "optimizer": "AdamW",
+  "lr_schedule": "cosine_with_linear_warmup",
+  "grad_clip": 1.0,
+  "grad_accum_steps": 8,
+  "precision": "fp16_amp",
+  "pretraining_status": "BLOCKED (0 approved corpus records)"
+}

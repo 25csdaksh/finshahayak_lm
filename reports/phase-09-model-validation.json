@@ -1,0 +1,1 @@
+{"phase": 9, "architecture": "Decoder-only causal Transformer (RMSNorm, RoPE, SwiGLU, tied embeddings)", "total_params": 33497600, "weights_updated": true}

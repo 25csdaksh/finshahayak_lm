@@ -1,0 +1,15 @@
+{
+  "phase": 1,
+  "runner": ".\\.venv\\Scripts\\python.exe -m pytest -v",
+  "total_tests": 16,
+  "passed": 16,
+  "failed": 0,
+  "skipped": 0,
+  "duration_seconds": 31.37,
+  "categories": {
+    "unit_tests": 10,
+    "integration_tests": 4,
+    "hardware_tests": 2
+  },
+  "status": "OK"
+}

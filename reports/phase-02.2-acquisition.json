@@ -1,0 +1,11 @@
+{
+  "phase": "2.2",
+  "approved_sources": 0,
+  "raw_documents_acquired": 0,
+  "clean_records": 0,
+  "status": "zero_records_retained",
+  "blockers": [
+    "Discovered Hugging Face finance datasets use software licenses (MIT/Apache-2.0) without clear text provenance or are evaluation benchmarks.",
+    "GODL-India (data.gov.in) is permissive but hosts tabular statistical CSVs rather than EN/HI/GU financial education prose."
+  ]
+}

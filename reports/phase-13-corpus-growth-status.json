@@ -1,0 +1,11 @@
+{
+  "phase": "13B",
+  "planned_stage1_goal_articles": "10-15",
+  "actual_submissions": 0,
+  "approved_records": 0,
+  "export_eligible_records": 0,
+  "pending_rights_checks": 0,
+  "pending_reviews": 0,
+  "language_distribution": {"en": 0, "hi": 0, "gu": 0},
+  "dataset_readiness": "NOT_READY"
+}

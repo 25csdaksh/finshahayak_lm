@@ -1,0 +1,52 @@
+{
+  "phase": 0,
+  "recommended_scenario": "Moderate",
+  "target_hardware": {
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "vram_mib": 6144,
+    "os": "Windows",
+    "python": "3.11.9",
+    "pytorch_cuda_installed": false
+  },
+  "scenarios": [
+    {
+      "name": "Conservative",
+      "parameters_approx": 25000000,
+      "layers": 8,
+      "hidden_dim": 384,
+      "attention_heads": 6,
+      "ffn_dim": 1024,
+      "context_length": 512,
+      "param_memory_fp16_mb": 50,
+      "estimated_peak_training_vram_gb": "2.0 - 2.8",
+      "dataset_tokens_chinchilla_20x": 500000000,
+      "feasibility_6gb": "High"
+    },
+    {
+      "name": "Moderate",
+      "parameters_approx": 50000000,
+      "layers": 12,
+      "hidden_dim": 512,
+      "attention_heads": 8,
+      "ffn_dim": 1376,
+      "context_length": 1024,
+      "param_memory_fp16_mb": 100,
+      "estimated_peak_training_vram_gb": "3.2 - 4.5",
+      "dataset_tokens_chinchilla_20x": 1000000000,
+      "feasibility_6gb": "High (Recommended)"
+    },
+    {
+      "name": "Experimental",
+      "parameters_approx": 110000000,
+      "layers": 16,
+      "hidden_dim": 768,
+      "attention_heads": 12,
+      "ffn_dim": 2048,
+      "context_length": 1024,
+      "param_memory_fp16_mb": 220,
+      "estimated_peak_training_vram_gb": "5.0 - 5.8",
+      "dataset_tokens_chinchilla_20x": 2200000000,
+      "feasibility_6gb": "Low / Risky (OOM risk on Windows WDDM)"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"phase": 5, "status": "verified", "optimizer": "AdamW", "scheduler": "cosine_with_warmup", "grad_accum": true, "amp_and_fp32": true}

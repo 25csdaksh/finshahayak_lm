@@ -1,0 +1,13 @@
+{
+  "phase": 4,
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "measured_prototype": {
+    "total_params": 33497600,
+    "batch_size": 4,
+    "seq_len": 512,
+    "precision": "fp16_amp",
+    "optimizer": "AdamW",
+    "peak_allocated_vram_mib": 1043.65,
+    "status": "passed"
+  }
+}

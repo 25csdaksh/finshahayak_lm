@@ -1,0 +1,25 @@
+{
+  "phase": "0.1",
+  "runner": "python -m unittest discover -s tests -v",
+  "total_tests": 12,
+  "passed": 12,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "duration_seconds": 0.711,
+  "status": "OK",
+  "tests": [
+    "test_corrupted_malformed_manifest",
+    "test_hash_match_and_manifest_verification",
+    "test_hash_mismatch_fails_clearly",
+    "test_missing_artifact_and_missing_manifest",
+    "test_invalid_reproducibility_types_fail",
+    "test_missing_required_key_fails",
+    "test_scratch_only_must_be_true",
+    "test_valid_config_passes",
+    "test_yaml_safe_load_integration",
+    "test_environment_report_serializable",
+    "test_missing_nvidia_smi_graceful_fallback",
+    "test_multi_gpu_parsing"
+  ]
+}

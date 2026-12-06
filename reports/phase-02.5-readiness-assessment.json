@@ -1,0 +1,8 @@
+{
+  "approved_records": 0,
+  "total_normalized_chars": 0,
+  "languages_present": [],
+  "ready_for_tokenizer_experimentation": false,
+  "ready_for_pretraining": false,
+  "reason": "0 approved records; pilot is PLANNED, not COMPLETED."
+}

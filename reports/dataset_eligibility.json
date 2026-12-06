@@ -1,0 +1,15 @@
+{
+  "phase_range": "201-210",
+  "total_pilot_records": 14,
+  "eligible_records": 0,
+  "approved_records": 0,
+  "review_status_counts": {
+    "AI_ASSISTED_DRAFT": 14
+  },
+  "blocking_gates": ["human_review", "rights_provenance"],
+  "tokenizer_status": "TOKENIZER_NOT_READY",
+  "pretraining_status": "PRETRAINING_NOT_READY",
+  "sft_status": "SFT_NOT_READY",
+  "tests_passed": 138,
+  "tests_failed": 0
+}

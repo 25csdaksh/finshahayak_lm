@@ -1,0 +1,53 @@
+{
+  "phase": "2.2",
+  "datasets": [
+    {
+      "name": "rohith2006345/finlit-india-complete-dataset",
+      "license_id": "MIT",
+      "software_vs_content_license": "MIT is a software license; underlying Q&A text provenance/synthetic origin unverified.",
+      "commercial_use_permitted": "unclear",
+      "gate_status": "LEGAL_REVIEW_REQUIRED",
+      "rationale": "Cannot infer text content rights from MIT software license without provenance audit."
+    },
+    {
+      "name": "NPCI/nemo-gym-indian-banking",
+      "license_id": "Apache-2.0",
+      "software_vs_content_license": "Apache-2.0; synthetic tool-use gym environment, not natural financial education prose.",
+      "commercial_use_permitted": "unclear",
+      "gate_status": "LEGAL_REVIEW_REQUIRED",
+      "rationale": "Synthetic RL environment; not suitable as primary natural-language financial education corpus."
+    },
+    {
+      "name": "bharatgenai/BhashaBench-Finance",
+      "license_id": "Apache-2.0",
+      "software_vs_content_license": "Apache-2.0; derived from Indian financial exams.",
+      "commercial_use_permitted": "unclear",
+      "gate_status": "LEGAL_REVIEW_REQUIRED",
+      "rationale": "Evaluation benchmark; training on it risks benchmark contamination and exam copyright issues."
+    },
+    {
+      "name": "bharatgenai/BhashaBench-Multi",
+      "license_id": "Apache-2.0",
+      "software_vs_content_license": "Apache-2.0; translated benchmark.",
+      "commercial_use_permitted": "unclear",
+      "gate_status": "LEGAL_REVIEW_REQUIRED",
+      "rationale": "Translated evaluation benchmark; not naturally authored EN/HI/GU prose."
+    },
+    {
+      "name": "Rajveer-code/IndiaFinBench",
+      "license_id": "CC-BY-4.0",
+      "software_vs_content_license": "CC-BY-4.0; evaluation benchmark referencing SEBI/RBI guidelines.",
+      "commercial_use_permitted": "yes_with_attribution_subject_to_underlying_rights",
+      "gate_status": "LEGAL_REVIEW_REQUIRED",
+      "rationale": "Evaluation benchmark; underlying regulatory text copyrights require verification."
+    },
+    {
+      "name": "data.gov.in (GODL-India Financial Inclusion)",
+      "license_id": "GODL-India",
+      "software_vs_content_license": "Content/data license permitting commercial & non-commercial derivative works with attribution.",
+      "commercial_use_permitted": "yes_with_attribution",
+      "gate_status": "REJECTED",
+      "rationale": "Permissive license, but datasets are tabular statistical CSVs rather than natural-language financial education text."
+    }
+  ]
+}

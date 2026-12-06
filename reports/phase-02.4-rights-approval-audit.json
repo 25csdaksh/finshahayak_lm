@@ -1,0 +1,23 @@
+{
+  "phase": "2.4",
+  "gate_enforced": true,
+  "approved_only_ingestion": true,
+  "submissions_missing_rights": 0,
+  "integration_audit": {
+    "total_input_records": 0,
+    "approved_records": 0,
+    "excluded_records": 0,
+    "exclusion_reasons": {},
+    "language_distribution": {
+      "en": 0,
+      "hi": 0,
+      "gu": 0
+    },
+    "split_distribution": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+    },
+    "cross_split_document_overlap": 0
+  }
+}

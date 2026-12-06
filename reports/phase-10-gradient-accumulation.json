@@ -1,0 +1,44 @@
+{
+  "phase": 10,
+  "results": [
+    {
+      "batch_size": 1,
+      "seq_len": 256,
+      "grad_accum": 1,
+      "status": "PASSED",
+      "oom": false,
+      "optimizer_updates": 4,
+      "last_loss": 9.7301,
+      "peak_allocated_mib": 666.92,
+      "peak_reserved_mib": 722.0,
+      "duration_sec": 0.268,
+      "tokens_per_sec": 3816.2
+    },
+    {
+      "batch_size": 1,
+      "seq_len": 256,
+      "grad_accum": 2,
+      "status": "PASSED",
+      "oom": false,
+      "optimizer_updates": 2,
+      "last_loss": 9.7248,
+      "peak_allocated_mib": 699.75,
+      "peak_reserved_mib": 790.0,
+      "duration_sec": 0.231,
+      "tokens_per_sec": 4424.7
+    },
+    {
+      "batch_size": 1,
+      "seq_len": 256,
+      "grad_accum": 4,
+      "status": "PASSED",
+      "oom": false,
+      "optimizer_updates": 1,
+      "last_loss": 9.718,
+      "peak_allocated_mib": 666.98,
+      "peak_reserved_mib": 724.0,
+      "duration_sec": 0.207,
+      "tokens_per_sec": 4955.7
+    }
+  ]
+}

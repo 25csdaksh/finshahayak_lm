@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-03T19:37:56.882390+00:00",
+  "batch_size": 4,
+  "sequence_length": 1024,
+  "precision": "fp16_amp",
+  "optimizer": "AdamW",
+  "status": "passed",
+  "total_params": 62331008,
+  "allocated_vram_mib": 1251.73,
+  "reserved_vram_mib": 2882.0,
+  "peak_allocated_vram_mib": 2762.84,
+  "peak_reserved_vram_mib": 2882.0,
+  "system_gpu_used_mib": 2999,
+  "error": null
+}

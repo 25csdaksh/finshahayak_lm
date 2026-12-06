@@ -1,0 +1,10 @@
+{
+  "phase": 19,
+  "candidate_records": 0,
+  "accepted_records": 0,
+  "export_eligible_records": 0,
+  "corpus_acceptance": "CORPUS_ACCEPTANCE_NOT_READY",
+  "dataset_export": "DATASET_EXPORT_NOT_READY",
+  "tokenizer": "TOKENIZER_NOT_READY",
+  "pretraining": "PRETRAINING_NOT_READY"
+}

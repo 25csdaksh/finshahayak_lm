@@ -1,0 +1,9 @@
+{
+  "phase": 3,
+  "d_model": 512,
+  "vocab_parameter_costs": [
+    {"vocab_size": 8000, "untied_params": 8192000, "tied_params": 4096000},
+    {"vocab_size": 16000, "untied_params": 16384000, "tied_params": 8192000},
+    {"vocab_size": 32000, "untied_params": 32768000, "tied_params": 16384000}
+  ]
+}

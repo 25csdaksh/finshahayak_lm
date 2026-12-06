@@ -1,0 +1,12 @@
+{
+  "phase_range": "181-185",
+  "cuda_available": true,
+  "approved_records": 0,
+  "eligible_tokens": 0,
+  "tokenizer_status": "TOKENIZER_NOT_READY",
+  "genuine_training_occurred": false,
+  "steps_completed": 0,
+  "pretraining_status": "PRETRAINING_NOT_READY",
+  "sft_status": "SFT_NOT_READY",
+  "smoke_training_status": "SMOKE_TRAINING_BLOCKED_NO_ELIGIBLE_DATA"
+}

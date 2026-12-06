@@ -1,0 +1,7 @@
+{
+  "phase": 4,
+  "vocab_sizes": [4000, 8000, 12000, 16000, 24000, 32000],
+  "d_model": 512,
+  "final_vocab_locked": false,
+  "note": "Final vocabulary size awaits Phase 3 corpus-based SentencePiece fertility benchmarks."
+}

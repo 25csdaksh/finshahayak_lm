@@ -1,0 +1,6 @@
+{
+  "phase": 14,
+  "status": "NOT_READY",
+  "ready": false,
+  "reason_codes": ["EMPTY_APPROVED_CORPUS"]
+}

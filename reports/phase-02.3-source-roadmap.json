@@ -1,0 +1,11 @@
+{
+  "phase": "2.3",
+  "tracks": [
+    "publisher_permission_requests",
+    "open_licensed_dataset_verification",
+    "human_authored_original_content_en_hi_gu",
+    "verified_public_domain_material"
+  ],
+  "current_approved_records": 0,
+  "tracker_path": "configs/acquisition_tracker.yaml"
+}

@@ -1,0 +1,6 @@
+{
+  "phase": 3,
+  "vocab_sizes_evaluated": [4000, 8000, 12000, 16000, 24000, 32000],
+  "selection_status": "DEFERRED_UNTIL_REAL_CORPUS",
+  "note": "Final vocabulary size must be selected using real EN/HI/GU corpus fertility and rare-word fragmentation measurements."
+}

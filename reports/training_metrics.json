@@ -1,0 +1,7 @@
+{
+  "training_executed": false,
+  "optimizer_steps": 0,
+  "train_loss": null,
+  "val_loss": null,
+  "checkpoint_path": null
+}

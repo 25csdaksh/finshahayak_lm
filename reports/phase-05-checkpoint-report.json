@@ -1,0 +1,1 @@
+{"phase": 5, "atomic_write": true, "sha256_manifest": true, "resume_compatibility_checks": ["model_config_sha256", "dataset_fingerprint", "tokenizer_fingerprint"]}

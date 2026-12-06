@@ -1,0 +1,9 @@
+{
+  "verdict": "INFRASTRUCTURE_READY_CORPUS_GATED",
+  "tokenizer_status": "TOKENIZER_NOT_READY",
+  "pretraining_status": "PRETRAINING_NOT_READY",
+  "sft_status": "SFT_NOT_READY",
+  "approved_corpus_count": 0,
+  "tests_passed": 105,
+  "tests_failed": 0
+}

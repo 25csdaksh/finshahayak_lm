@@ -1,0 +1,7 @@
+{
+  "phase": 21,
+  "corpus_status": "CORPUS_EMPTY",
+  "benchmark_status": "TOKENIZER_BENCHMARK_BLOCKED",
+  "tokenizer_readiness": "TOKENIZER_TRAINING_NOT_READY",
+  "languages": {"en": 0, "hi": 0, "gu": 0}
+}

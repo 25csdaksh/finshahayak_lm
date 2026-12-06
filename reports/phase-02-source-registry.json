@@ -1,0 +1,33 @@
+{
+  "phase": 2,
+  "registry_path": "configs/source_registry.yaml",
+  "total_candidate_sources": 4,
+  "approved_sources": 0,
+  "unverified_sources": 4,
+  "sources": [
+    {
+      "source_id": "rbi_fin_edu_public",
+      "publisher": "Reserve Bank of India (RBI)",
+      "permitted_usage_status": "UNVERIFIED",
+      "approved_for_ingestion": false
+    },
+    {
+      "source_id": "sebi_investor_edu",
+      "publisher": "Securities and Exchange Board of India (SEBI)",
+      "permitted_usage_status": "UNVERIFIED",
+      "approved_for_ingestion": false
+    },
+    {
+      "source_id": "npci_upi_safety",
+      "publisher": "National Payments Corporation of India (NPCI)",
+      "permitted_usage_status": "UNVERIFIED",
+      "approved_for_ingestion": false
+    },
+    {
+      "source_id": "irdai_policyholder_edu",
+      "publisher": "Insurance Regulatory and Development Authority of India (IRDAI)",
+      "permitted_usage_status": "UNVERIFIED",
+      "approved_for_ingestion": false
+    }
+  ]
+}

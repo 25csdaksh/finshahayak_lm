@@ -1,0 +1,7 @@
+{
+  "python_version": "3.11.9",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "tests_passed": 139,
+  "tests_failed": 0
+}

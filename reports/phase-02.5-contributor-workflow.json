@@ -1,0 +1,14 @@
+{
+  "phase": "2.5",
+  "pilot_status": "PLANNED",
+  "contributor_steps": [
+    "pseudonymous_registration",
+    "authorship_declaration",
+    "rights_and_training_permission",
+    "content_submission",
+    "editorial_and_fact_check",
+    "language_and_pii_review",
+    "final_approval_or_revision"
+  ],
+  "actual_submissions_count": 0
+}

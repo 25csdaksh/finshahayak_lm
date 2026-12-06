@@ -1,0 +1,8 @@
+{
+  "phase": 3,
+  "evaluation_type": "synthetic_unit_test_fixtures_only",
+  "real_corpus_evaluated": false,
+  "languages_tested": ["en", "hi", "gu", "mixed"],
+  "round_trip_accuracy": 1.0,
+  "note": "ReferenceByteTokenizer unit-test fixture results only; does not represent real-world language coverage."
+}

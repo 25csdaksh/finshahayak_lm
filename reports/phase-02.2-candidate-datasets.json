@@ -1,0 +1,49 @@
+{
+  "phase": "2.2",
+  "discovery_date": "2026-12-04",
+  "candidates_discovered": 6,
+  "candidates": [
+    {
+      "name": "rohith2006345/finlit-india-complete-dataset",
+      "url": "https://huggingface.co/datasets/rohith2006345/finlit-india-complete-dataset",
+      "languages": ["en", "hi"],
+      "domain": "indian_personal_finance_qa",
+      "declared_license": "MIT"
+    },
+    {
+      "name": "NPCI/nemo-gym-indian-banking",
+      "url": "https://huggingface.co/datasets/NPCI/nemo-gym-indian-banking",
+      "languages": ["en"],
+      "domain": "indian_banking_synthetic_env",
+      "declared_license": "Apache-2.0"
+    },
+    {
+      "name": "bharatgenai/BhashaBench-Finance",
+      "url": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Finance",
+      "languages": ["en", "hi"],
+      "domain": "indian_finance_exam_benchmark",
+      "declared_license": "Apache-2.0"
+    },
+    {
+      "name": "bharatgenai/BhashaBench-Multi",
+      "url": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi",
+      "languages": ["en", "hi", "gu"],
+      "domain": "multilingual_benchmark_translated",
+      "declared_license": "Apache-2.0"
+    },
+    {
+      "name": "Rajveer-code/IndiaFinBench",
+      "url": "https://huggingface.co/datasets/Rajveer-code/IndiaFinBench",
+      "languages": ["en"],
+      "domain": "indian_regulatory_benchmark",
+      "declared_license": "CC-BY-4.0"
+    },
+    {
+      "name": "data.gov.in (GODL-India Financial Inclusion)",
+      "url": "https://data.gov.in",
+      "languages": ["en"],
+      "domain": "banking_statistics_tabular",
+      "declared_license": "GODL-India"
+    }
+  ]
+}

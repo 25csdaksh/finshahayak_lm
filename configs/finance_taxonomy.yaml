@@ -1,0 +1,94 @@
+# FinSahayakLM V2 — Indian Finance Education Taxonomy (15 Categories)
+# Educational scope only: no individualized investment, legal, or tax advice.
+
+categories:
+  - id: "banking_fundamentals"
+    name: "Banking Fundamentals"
+    languages: ["en", "hi", "gu"]
+    audience: "General retail banking users"
+    avoid_claims: ["Guaranteed bank returns above RBI-regulated norms"]
+    required_citations: ["RBI Financial Education"]
+  - id: "upi_digital_payments"
+    name: "UPI and Digital Payment Concepts"
+    languages: ["en", "hi", "gu"]
+    audience: "Digital payment users"
+    avoid_claims: ["Guaranteed fraud recovery"]
+    required_citations: ["NPCI UPI Safety"]
+  - id: "personal_budgeting"
+    name: "Personal Budgeting"
+    languages: ["en", "hi", "gu"]
+    audience: "Households and students"
+    avoid_claims: ["One-size-fits-all income allocation"]
+    required_citations: ["NCFE Financial Literacy"]
+  - id: "saving_financial_planning"
+    name: "Saving and Financial Planning"
+    languages: ["en", "hi", "gu"]
+    audience: "Savers and beginners"
+    avoid_claims: ["Guaranteed wealth creation"]
+    required_citations: ["NCFE", "RBI"]
+  - id: "loans_and_interest"
+    name: "Loans and Interest"
+    languages: ["en", "hi", "gu"]
+    audience: "Retail borrowers"
+    avoid_claims: ["Personalized loan eligibility guarantees"]
+    required_citations: ["RBI Fair Practices Code"]
+  - id: "credit_scores_reports"
+    name: "Credit Scores and Credit Reports"
+    languages: ["en", "hi", "gu"]
+    audience: "Credit card and loan users"
+    avoid_claims: ["Instant credit score repair"]
+    required_citations: ["RBI Credit Information Guidelines"]
+  - id: "insurance_fundamentals"
+    name: "Insurance Fundamentals"
+    languages: ["en", "hi", "gu"]
+    audience: "Policyholders"
+    avoid_claims: ["Guaranteed claim settlement"]
+    required_citations: ["IRDAI Policyholder Education"]
+  - id: "investment_fundamentals"
+    name: "Investment Fundamentals"
+    languages: ["en", "hi", "gu"]
+    audience: "Beginner investors"
+    avoid_claims: ["Stock tips or guaranteed returns"]
+    required_citations: ["SEBI Investor Education"]
+  - id: "mutual_fund_concepts"
+    name: "Mutual Fund Concepts"
+    languages: ["en", "hi", "gu"]
+    audience: "Retail mutual fund learners"
+    avoid_claims: ["Guaranteed NAV appreciation"]
+    required_citations: ["SEBI / AMFI Investor Education"]
+  - id: "taxation_fundamentals"
+    name: "Taxation Fundamentals"
+    languages: ["en", "hi", "gu"]
+    audience: "Individual taxpayers"
+    avoid_claims: ["Personalized tax-saving advice"]
+    required_citations: ["Income Tax India"]
+  - id: "rbi_financial_institutions"
+    name: "RBI and Financial Institutions"
+    languages: ["en", "hi", "gu"]
+    audience: "General public"
+    avoid_claims: ["Unverified policy predictions"]
+    required_citations: ["RBI Official Publications"]
+  - id: "financial_fraud_awareness"
+    name: "Financial Fraud Awareness"
+    languages: ["en", "hi", "gu"]
+    audience: "All digital finance users"
+    avoid_claims: ["Unofficial recovery promises"]
+    required_citations: ["RBI Kehta Hai", "Cybercrime.gov.in"]
+  - id: "consumer_financial_rights"
+    name: "Consumer Financial Rights"
+    languages: ["en", "hi", "gu"]
+    audience: "Banking and insurance consumers"
+    avoid_claims: ["Legal representation"]
+    required_citations: ["RBI Integrated Ombudsman Scheme"]
+  - id: "gujarati_financial_terminology"
+    name: "Financial Terminology in Gujarati"
+    languages: ["gu"]
+    audience: "Gujarati-speaking learners"
+    avoid_claims: ["Machine-translated unreviewed terms"]
+    required_citations: ["NCFE / RBI Gujarati Glossaries"]
+  - id: "hindi_financial_terminology"
+    name: "Financial Terminology in Hindi"
+    languages: ["hi"]
+    audience: "Hindi-speaking learners"
+    avoid_claims: ["Machine-translated unreviewed terms"]
+    required_citations: ["NCFE / RBI Hindi Glossaries"]

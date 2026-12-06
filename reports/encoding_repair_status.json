@@ -1,0 +1,9 @@
+{
+  "file": "data/staging_pilot_corpus.jsonl",
+  "valid_utf8": true,
+  "nfc_clean": true,
+  "corrupted": false,
+  "repair_needed": false,
+  "rows_audited": 14,
+  "approved_records": 0
+}

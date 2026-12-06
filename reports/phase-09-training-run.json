@@ -1,0 +1,23 @@
+{
+  "mode": "TEST_ONLY",
+  "status": "PASSED",
+  "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "cuda_available": true,
+  "vram_total_mib": 6143.5,
+  "total_params": 33497600,
+  "batch_size": 2,
+  "seq_len": 512,
+  "grad_accum_steps": 2,
+  "optimizer_updates": 2,
+  "last_loss": 9.7633,
+  "last_grad_norm": 2.0297,
+  "weight_max_delta": 0.000606,
+  "weights_updated": true,
+  "duration_sec": 2.578,
+  "tokens_per_sec": 1588.8,
+  "mem_before_mib": 0.0,
+  "mem_after_mib": 144.78,
+  "peak_allocated_mib": 1014.53,
+  "peak_reserved_mib": 1062.0,
+  "checkpoint_verified": true
+}

@@ -1,0 +1,12 @@
+{
+  "phase_range": "186-190",
+  "records_created": 0,
+  "drafts": 10,
+  "approved_records": 0,
+  "eligible_tokens": 0,
+  "rights_status": "PERMISSION_PENDING",
+  "tests_passed": 136,
+  "tests_failed": 0,
+  "training_readiness": "SMOKE_TRAINING_BLOCKED_NO_ELIGIBLE_DATA",
+  "genuine_training_occurred": false
+}

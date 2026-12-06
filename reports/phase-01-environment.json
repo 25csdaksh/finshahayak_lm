@@ -1,0 +1,39 @@
+{
+  "timestamp_utc": "2026-12-03T19:36:50.164787+00:00",
+  "os": {
+    "system": "Windows",
+    "release": "10",
+    "version": "10.0.26300",
+    "machine": "AMD64"
+  },
+  "python": {
+    "version": "3.11.9",
+    "executable": "C:\\soni\\finshahayak_lm\\.venv\\Scripts\\python.exe"
+  },
+  "gpu": {
+    "available": true,
+    "gpu_count": 1,
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "driver_version": "581.86",
+        "vram_total_mib": 6144,
+        "vram_free_mib": 6002
+      }
+    ]
+  },
+  "pytorch": {
+    "installed": true,
+    "version": "2.6.0+cu124",
+    "cuda_available": true,
+    "cuda_version": "12.4",
+    "device_count": 1,
+    "devices": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+      }
+    ]
+  }
+}

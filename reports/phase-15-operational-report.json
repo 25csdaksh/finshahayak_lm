@@ -1,0 +1,17 @@
+{
+  "phase": 15,
+  "registered_contributors": 0,
+  "consent_complete_contributors": 0,
+  "withdrawn_contributors": 0,
+  "assignments_issued": 0,
+  "submissions_received": 0,
+  "approved_records": 0,
+  "export_eligible_records": 0,
+  "language_wise_approved": {"en": 0, "hi": 0, "gu": 0},
+  "readiness": {
+    "operational_readiness": "READY",
+    "corpus_readiness": "CORPUS_NOT_READY",
+    "tokenizer_readiness": "TOKENIZER_NOT_READY",
+    "pretraining_readiness": "PRETRAINING_NOT_READY"
+  }
+}

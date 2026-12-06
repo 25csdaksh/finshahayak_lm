@@ -1,0 +1,11 @@
+{
+  "phase": 12,
+  "status": "AWAITING_EXTERNAL_CONTRIBUTOR_ACTION",
+  "actual_submissions": 0,
+  "approved_records": 0,
+  "rights_cleared_records": 0,
+  "export_eligible_records": 0,
+  "language_distribution": {"en": 0, "hi": 0, "gu": 0},
+  "topic_distribution": {},
+  "dataset_readiness": "NOT_READY"
+}

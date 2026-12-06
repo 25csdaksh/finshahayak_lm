@@ -1,0 +1,24 @@
+{
+  "phase": "2.5",
+  "assignments_count": 3,
+  "assignments": [
+    {
+      "assignment_id": "ASN-001",
+      "language": "en",
+      "domain": "upi_digital_payments",
+      "topic": "UPI Safety and Fraud Prevention"
+    },
+    {
+      "assignment_id": "ASN-002",
+      "language": "hi",
+      "domain": "banking",
+      "topic": "\u092c\u091a\u0924 \u0916\u093e\u0924\u093e \u0914\u0930 \u092c\u094d\u092f\u093e\u091c \u0917\u0923\u0928\u093e (Savings Account & Interest)"
+    },
+    {
+      "assignment_id": "ASN-003",
+      "language": "gu",
+      "domain": "credit_loans",
+      "topic": "\u0ab2\u0acb\u0aa8 \u0a85\u0aa8\u0ac7 EMI \u0aa8\u0ac0 \u0ab8\u0aae\u0a9c (Understanding Loans & EMI)"
+    }
+  ]
+}

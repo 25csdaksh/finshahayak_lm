@@ -1,0 +1,9 @@
+{
+  "phase": 34,
+  "production_corpus_size": 0,
+  "export_eligible_records": 0,
+  "staging_ai_drafts": 10,
+  "rights_approved_records": 0,
+  "tokenizer_readiness": "TOKENIZER_NOT_READY",
+  "pretraining_readiness": "PRETRAINING_NOT_READY"
+}

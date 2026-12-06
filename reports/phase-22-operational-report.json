@@ -1,0 +1,9 @@
+{
+  "phase": 22,
+  "real_production_corpus_count": 0,
+  "actual_contributor_count": 0,
+  "first_real_submission_received": false,
+  "any_submission_passed_review": false,
+  "tokenizer_readiness": "NOT_READY",
+  "pretraining_readiness": "NOT_READY"
+}

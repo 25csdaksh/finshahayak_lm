@@ -1,0 +1,7 @@
+{
+  "phase": "2.2",
+  "clean_records": 0,
+  "pii_exclusions": 0,
+  "duplicates_removed": 0,
+  "cross_split_leakage": 0
+}

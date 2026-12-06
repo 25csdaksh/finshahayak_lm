@@ -1,0 +1,1 @@
+{"phase": 10, "best_among_tested": {"batch_size": 4, "seq_len": 512, "tokens_per_sec": 16169.1, "peak_allocated_mib": 1309.36}, "stability_25_updates_tok_per_sec": 16938.0}

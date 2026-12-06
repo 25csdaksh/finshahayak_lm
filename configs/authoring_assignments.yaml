@@ -1,0 +1,42 @@
+# FinSahayakLM V2 — Human Authoring Assignment Catalog
+# Assignments are prompts for verified human contributors, NOT training records.
+
+assignments:
+  - assignment_id: "ASN-001"
+    topic: "UPI Safety and Fraud Prevention"
+    domain: "upi_digital_payments"
+    language: "en"
+    learning_objective: "Explain UPI PIN safety, collect-request scams, and official reporting channels."
+    intended_audience: "First-time digital payment users in India"
+    required_coverage: ["UPI PIN vs OTP", "QR code scan risks", "1930 cybercrime helpline"]
+    accuracy_requirements: "Cite NPCI/RBI public advisories; no guaranteed recovery claims."
+    source_reference_requirements: ["NPCI UPI Safety", "RBI Ombudsman"]
+    copyright_originality_instructions: "100% original human-authored prose; no AI generation or copy-paste."
+    suggested_length_words: [400, 800]
+    review_checklist: ["authorship_verified", "rights_signed", "fact_checked", "pii_clear"]
+
+  - assignment_id: "ASN-002"
+    topic: "बचत खाता और ब्याज गणना (Savings Account & Interest)"
+    domain: "banking"
+    language: "hi"
+    learning_objective: "Explain how savings account interest is calculated daily and credited quarterly."
+    intended_audience: "Hindi-speaking retail banking beginners"
+    required_coverage: ["दैनिक शेष गणना", "तिमाही ब्याज", "न्यूनतम शेष नियम"]
+    accuracy_requirements: "Use illustrative ₹ examples clearly marked as examples."
+    source_reference_requirements: ["RBI Savings Bank Guidelines"]
+    copyright_originality_instructions: "Naturally authored Hindi; no machine translation."
+    suggested_length_words: [400, 800]
+    review_checklist: ["authorship_verified", "rights_signed", "fact_checked", "hindi_script_reviewed"]
+
+  - assignment_id: "ASN-003"
+    topic: "લોન અને EMI ની સમજ (Understanding Loans & EMI)"
+    domain: "credit_loans"
+    language: "gu"
+    learning_objective: "Explain principal, interest rate, tenure, and how EMI works."
+    intended_audience: "Gujarati-speaking borrowers"
+    required_coverage: ["મૂળ રકમ", "વ્યાજ દર", "સમયગાળો", "પ્રોસેસિંગ ફી"]
+    accuracy_requirements: "Educational explanation only; no personalized loan advice."
+    source_reference_requirements: ["RBI Fair Practices Code"]
+    copyright_originality_instructions: "Naturally authored Gujarati; preserve ₹ and Gujarati numerals/script."
+    suggested_length_words: [400, 800]
+    review_checklist: ["authorship_verified", "rights_signed", "fact_checked", "gujarati_script_reviewed"]

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FinSahayakLM V2 — Local Finance Education</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 820px; margin: 2rem auto; padding: 0 1rem; }
+    .banner { background: #fff3cd; border: 1px solid #ffeeba; padding: 0.75rem 1rem; border-radius: 6px; margin-bottom: 1rem; }
+    .panel { border: 1px solid #ddd; padding: 1rem; border-radius: 6px; margin-bottom: 1rem; }
+    textarea { width: 100%; min-height: 70px; }
+    button { padding: 0.5rem 1rem; cursor: pointer; }
+    pre { background: #f8f9fa; padding: 0.75rem; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h1>FinSahayakLM V2 — Local Finance Education</h1>
+  <div class="banner">
+    <strong>Model Status:</strong> TOKENIZER_NOT_READY / PRETRAINING_NOT_READY (0 approved corpus records).
+    Educational use only; not personalized financial advice.
+  </div>
+  <div class="panel">
+    <label for="lang">Language:</label>
+    <select id="lang">
+      <option value="auto">Auto</option>
+      <option value="en">English</option>
+      <option value="hi">Hindi</option>
+      <option value="gu">Gujarati</option>
+    </select>
+    <br /><br />
+    <textarea id="query" placeholder="Ask a finance education question..."></textarea>
+    <br /><br />
+    <button onclick="sendChat()">Send</button>
+    <button onclick="document.getElementById('out').textContent=''">Clear</button>
+    <pre id="out"></pre>
+  </div>
+  <script>
+    async function sendChat() {
+      const query = document.getElementById('query').value;
+      const language = document.getElementById('lang').value;
+      const res = await fetch('/chat', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({query, language})
+      });
+      document.getElementById('out').textContent = JSON.stringify(await res.json(), null, 2);
+    }
+  </script>
+</body>
+</html>

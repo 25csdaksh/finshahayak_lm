@@ -1,0 +1,1 @@
+{"phase": 7, "runner": ".\\.venv\\Scripts\\python.exe -m pytest -v", "total_tests": 59, "passed": 59, "failed": 0, "skipped": 0, "duration_seconds": 7.08, "status": "OK"}

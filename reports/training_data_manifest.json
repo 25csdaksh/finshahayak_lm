@@ -1,0 +1,7 @@
+{
+  "eligible_records": 0,
+  "eligible_record_ids": [],
+  "languages": {"en": 0, "hi": 0, "gu": 0},
+  "staging_pilot_records": 14,
+  "status": "BLOCKED_NO_ELIGIBLE_DATA"
+}

@@ -1,0 +1,12 @@
+{
+  "platform": "FinSahayakLM V2",
+  "architecture": "modular_3_tier",
+  "ai_model_status": "NOT_READY",
+  "tokenizer_status": "TOKENIZER_NOT_READY",
+  "pretraining_status": "PRETRAINING_NOT_READY",
+  "sft_status": "SFT_NOT_READY",
+  "approved_corpus_count": 0,
+  "backend_api_version": "v1",
+  "tests_passed": 131,
+  "tests_failed": 0
+}

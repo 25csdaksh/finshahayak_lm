@@ -1,0 +1,13 @@
+{
+  "phase": 18,
+  "total_imported_records": 0,
+  "approved_records": 0,
+  "export_eligible_records": 0,
+  "language_coverage": {"en": 0, "hi": 0, "gu": 0},
+  "readiness": {
+    "corpus": "CORPUS_NOT_READY",
+    "dataset_export": "DATASET_EXPORT_NOT_READY",
+    "tokenizer": "TOKENIZER_NOT_READY",
+    "pretraining": "PRETRAINING_NOT_READY"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "phase": 4,
+  "recommended_architecture": {
+    "type": "Decoder-only causal Transformer (Llama-style)",
+    "norm": "RMSNorm (Pre-Norm)",
+    "activation": "SwiGLU",
+    "positional_encoding": "RoPE",
+    "attention": "Multi-Head Causal Self-Attention (SDPA)",
+    "tied_embeddings": true
+  },
+  "alternatives": [
+    "Pre-LayerNorm + GELU + Learned Positional Embeddings",
+    "Grouped-Query Attention (GQA) — unnecessary complexity at 33M-50M scale"
+  ]
+}

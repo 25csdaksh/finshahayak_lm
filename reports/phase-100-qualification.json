@@ -1,0 +1,16 @@
+{
+  "phase_range": "91-100",
+  "verdict": "ENGINEERING READY",
+  "approved_records": 0,
+  "eligible_tokens": 0,
+  "tokenizer_status": "TOKENIZER_NOT_READY",
+  "pretraining_status": "PRETRAINING_NOT_READY",
+  "sft_status": "SFT_NOT_READY",
+  "tests": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -v",
+    "passed": 122,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 7.73
+  }
+}

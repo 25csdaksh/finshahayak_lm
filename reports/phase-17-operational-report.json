@@ -1,0 +1,22 @@
+{
+  "phase": 17,
+  "invited_contributors": 0,
+  "registered_contributors": 0,
+  "consent_complete_contributors": 0,
+  "assignments_issued": 0,
+  "genuine_submissions_received": 0,
+  "revisions_requested": 0,
+  "content_approved": 0,
+  "compliance_approved": 0,
+  "rejected_submissions": 0,
+  "withdrawn_submissions": 0,
+  "revoked_records": 0,
+  "export_eligible_records": 0,
+  "language_coverage": {"en": 0, "hi": 0, "gu": 0},
+  "average_quality_score": "NOT_AVAILABLE",
+  "readiness": {
+    "corpus": "CORPUS_NOT_READY",
+    "tokenizer": "TOKENIZER_NOT_READY",
+    "pretraining": "PRETRAINING_NOT_READY"
+  }
+}
